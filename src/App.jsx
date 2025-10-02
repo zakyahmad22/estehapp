@@ -320,7 +320,7 @@ export default function Testimoni() {
             <div className="flex flex-col md:flex-row items-center bg-white/90 rounded-3xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 border border-yellow-200">
               {/* Gambar */}
               <img
-                src="../src/assets/esteh.jpg"
+                src="images/esteh.jpg"
                 alt="Promo Beli 3 Gratis 1"
                 className="w-full md:w-1/3 h-40 object-cover md:h-full"
               />
@@ -344,7 +344,7 @@ export default function Testimoni() {
             <div className="flex flex-col md:flex-row items-center bg-white/90 rounded-3xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 border border-yellow-200">
               {/* Gambar */}
               <img
-                src="../src/assets/esteh.jpg"
+                src="images/esteh.jpg"
                 alt="Promo Diskon Pelajar"
                 className="w-full md:w-1/3 h-40 object-cover md:h-full"
               />
