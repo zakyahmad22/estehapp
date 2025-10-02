@@ -1,6 +1,6 @@
 // src/App.jsx
 import React, { useState, useEffect } from "react";
-import heroImage from "./assets/esteh3.jpg";
+import heroImage from "../public/images/esteh3.jpg";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -13,42 +13,42 @@ const menus = [
     name: "Es Teh Original",
     price: 5000,
     desc: "Rasa klasik, segar sepanjang hari",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
   {
     id: 2,
     name: "Es Teh Lemon",
     price: 7000,
     desc: "Perpaduan teh segar & lemon asam manis",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
   {
     id: 3,
     name: "Es Teh Susu",
     price: 8000,
     desc: "Nikmatnya teh berpadu lembut dengan susu",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
   {
     id: 4,
     name: "Es Teh Hijau",
     price: 9000,
     desc: "Segar & menyehatkan dengan aroma khas",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
   {
     id: 5,
     name: "Es Teh Jeruk",
     price: 10000,
     desc: "Segar & menyehatkan dengan aroma khas",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
   {
     id: 6,
     name: "Es Teh Apel",
     price: 11000,
     desc: "Segar & menyehatkan dengan aroma khas",
-    img: "../src/assets/esteh.jpg",
+    img: "images/esteh.jpg",
   },
 ];
 
